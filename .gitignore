@@ -1,0 +1,22 @@
+# IDE / editor
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Cursor / local tooling
+terminals/
+_audit_*.py
+_validate.py
+_pbix_review.py

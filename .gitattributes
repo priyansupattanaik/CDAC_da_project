@@ -1,2 +1,3 @@
+# Git LFS — required for GitHub (100 MB file limit)
 *.pbix filter=lfs diff=lfs merge=lfs -text
 output/youtube_cleaned.csv filter=lfs diff=lfs merge=lfs -text
